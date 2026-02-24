@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/dev/LogisticsSite && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes 2>&1)",
+      "Bash(cd /c/dev/LogisticsSite && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes --name shuda-logistics 2>&1)",
+      "Bash(mkdir -p /c/dev/temp-shuda && cd /c/dev/temp-shuda && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes 2>&1)",
+      "Bash(cp:*)",
+      "Bash(tail:*)",
+      "Bash(cd /c/dev/LogisticsSite && npm run build 2>&1)",
+      "Bash(cmd.exe:*)",
+      "Bash(cd:*)"
+    ]
+  }
+}
